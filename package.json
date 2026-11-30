@@ -5,7 +5,7 @@
   "description": "Bulk-delete your own Threads posts within the official API's 100-per-day quota",
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   },
   "scripts": {
     "test": "vitest run",
